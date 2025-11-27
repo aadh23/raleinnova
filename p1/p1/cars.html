@@ -1,0 +1,21 @@
+<!-- cars.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Car Form</title>
+</head>
+<body>
+
+  <!-- Contact Us Section -->
+  <section id="Contactus">
+    <h2>Contact Us</h2>
+
+    <form action="{% url 'car_form' %}#Contactus" method="post">
+      {% csrf_token %}
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="submit" value="Submit">
+    </form>
+  </section>
+
+</body>
+</html>
